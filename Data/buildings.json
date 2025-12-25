@@ -1,0 +1,188 @@
+[
+	{
+		"id": "wall_stone",
+		"name": "Kamenná Zeď",
+		"type": "building",
+		"ui_category": "structure",
+		"size": [1, 1],
+		"passable": false,
+		"rotatable": false,
+		"description": "Zeď z nahrubo opracovaného kamene. Chrání před větrem i nepřáteli.",
+		"max_health": 150,
+		"components": {
+			"cover": {
+				"percent": 0.75
+			}
+		},
+		"construction": {
+			"tile_id": [2, 0],
+			"cost": {
+				"stone": 15
+			},
+			"work_amount": 10
+		}
+	},
+	{
+		"id": "wall_wood",
+		"name": "Dřevěná Zeď",
+		"type": "building",
+		"ui_category": "structure",
+		"size": [1, 1],
+		"passable": false,
+		"rotatable": false,
+		"description": "Jednoduchá dřevěná zeď. Chrání před větrem i nepřáteli.",
+		"max_health": 100,
+		"components": {
+			"cover": {
+				"percent": 0.50
+			},
+			"flammable": {
+				"fuel_value": 10,
+				"fire_spread": 0.2
+			}
+		},
+		"construction": {
+			"tile_id": [0, 1],
+			"cost": {
+				"wood": 10
+			},
+			"work_amount": 5
+		}
+	},
+	{
+		"id": "floor_wood",
+		"name": "Dřevěná Podlaha",
+		"type": "building",
+		"ui_category": "floors",
+		"size": [1, 1],
+		"passable": true,
+		"layer": "floor",
+		"description": "Jednoduchá podlaha z prken. Zvyšuje pohodlí a čistotu.",
+		"max_health": 100,
+		"assets": {
+			"icon": "res://assets/Icons/wood_log.png"
+		},
+		"components": {
+			"beauty_source": {
+				"amount": 2,
+				"range": 0
+			},
+			"flammable": {
+				"fuel_value": 5
+			}
+		},
+		"construction": {
+			"tile_id": [3, 0],
+			"cost": {
+				"wood": 5
+			},
+			"work_amount": 3
+		}
+	},
+	{
+		"id": "floor_stone",
+		"name": "Kamenná Podlaha",
+		"type": "building",
+		"ui_category": "floors",
+		"size": [1, 1],
+		"passable": true,
+		"layer": "floor",
+		"description": "Jednoduchá podlaha z opracovaného kamene. Zvyšuje pohodlí a čistotu.",
+		"max_health": 120,
+		"components": {
+			"beauty_source": {
+				"amount": 1,
+				"range": 0
+			}
+		},
+		"construction": {
+			"tile_id": [1, 1],
+			"cost": {
+				"stone": 15 
+			},
+			"work_amount": 8
+		}
+	},
+	{
+		"id": "door_wood",
+		"name": "Dřevěné Dveře",
+		"type": "building",
+		"ui_category": "structure",
+		"size": [1, 1],
+		"passable": true,
+		"rotatable": true,
+		"description": "Dveře z masivního dřeva. Umožňují průchod, ale udržují teplo.",
+		"max_health": 150,
+		"components": {
+			"door": {
+				"open_speed": 1.0,
+				"insulation": 0.8
+			},
+			"flammable": {
+				"fuel_value": 10
+			}
+		},
+		"construction": {
+			"tile_id": [4, 0],
+			"cost": {
+				"wood": 4
+			},
+			"work_amount": 15
+		}
+	},
+	{
+		"id": "bed_basic",
+		"name": "Dřevěná postel",
+		"type": "building",
+		"ui_category": "furniture",
+		"size": [1, 1],
+		"passable": true,
+		"rotatable": true,
+		"description": "Prosté lůžko vycpané slámou a rákosím.",
+		"max_health": 50,
+		"components": {
+			"rest_facility": {
+				"comfort": 0.8,
+				"slots": 1,
+				"efficiency": 1.0
+			},
+			"flammable": {
+				"fuel_value": 15
+			}
+		},
+		"construction": {
+			"tile_id": [3, 1],
+			"cost": {
+				"wood": 5,
+				"rakos": 10
+			},
+			"work_amount": 20
+		}
+	},	
+	{
+		"id": "bed_iron",
+		"name": "Železná postel",
+		"type": "building",
+		"ui_category": "furniture",
+		"size": [1, 1],
+		"passable": true,
+		"rotatable": true,
+		"description": "Pohodlné železné lůžko vycpané slámou a rákosím.",
+		"max_health": 80,
+		"components": {
+			"rest_facility": {
+				"comfort": 1.2,
+				"slots": 1,
+				"efficiency": 1.1
+			}
+		},
+		"construction": {
+			"tile_id": [4, 1],
+			"cost": {
+				"iron": 10,
+				"rakos": 15
+			},
+			"work_amount": 30
+		}
+	}
+]

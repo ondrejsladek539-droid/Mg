@@ -1,0 +1,29 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="MG"
+run/main_scene="res://Scripts/Data/Main.tscn"
+config/features=PackedStringArray("4.5", "Forward Plus")
+config/icon="res://icon.svg"
+
+[autoload]
+
+JobManager="*res://Scripts/Core/JobManager.gd"
+GameData="*res://Scripts/Core/GameData.gd"
+ProductionManager="*res://Scripts/Core/ProductionManager.gd"
+ThemeManager="*res://Scripts/Core/ThemeManager.gd"
+HierarchyManager="*res://Scripts/Managers/HierarchyManager.gd"
+EventManager="*res://Scripts/Managers/EventManager.gd"
+
+[dotnet]
+
+project/assembly_name="MG"

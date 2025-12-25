@@ -1,0 +1,62 @@
+[
+	{
+		"id": "standard",
+		"name": "Standardní provoz",
+		"description": "Běžná pracovní doba a standardní příděly.",
+		"department": "ANY",
+		"effects": {
+			"efficiency": 1.0,
+			"mood_cost": 1.0,
+			"fatigue_rate": 1.0,
+			"resource_consumption": 1.0
+		}
+	},
+	{
+		"id": "crunch",
+		"name": "Přesčasy",
+		"description": "Dlouhé směny. Vyšší produkce za cenu únavy a nespokojenosti.",
+		"department": "ANY",
+		"effects": {
+			"efficiency": 1.25,
+			"mood_cost": 1.5,
+			"fatigue_rate": 1.4,
+			"resource_consumption": 1.2
+		}
+	},
+	{
+		"id": "safety_first",
+		"name": "Bezpečnost především",
+		"description": "Pomalá, ale bezpečná práce. Minimální riziko úrazů.",
+		"department": "CRAFTING",
+		"effects": {
+			"efficiency": 0.8,
+			"accident_chance": 0.1,
+			"fatigue_rate": 0.9,
+			"resource_consumption": 1.0
+		}
+	},
+	{
+		"id": "rationing",
+		"name": "Přídělový systém",
+		"description": "Šetření surovinami za cenu efektivity.",
+		"department": "FARMING",
+		"effects": {
+			"efficiency": 0.9,
+			"resource_consumption": 0.7,
+			"mood_cost": 1.2,
+			"fatigue_rate": 1.1
+		}
+	},
+	{
+		"id": "double_rations",
+		"name": "Dvojité příděly",
+		"description": "Lépe živení pracovníci pracují lépe a jsou šťastnější.",
+		"department": "ANY",
+		"effects": {
+			"efficiency": 1.1,
+			"mood_gain": 1.2,
+			"resource_consumption": 2.0,
+			"fatigue_rate": 0.9
+		}
+	}
+]

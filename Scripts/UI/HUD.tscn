@@ -1,0 +1,117 @@
+[gd_scene load_steps=3 format=3 uid="uid://hud_scene_uid"]
+
+[ext_resource type="Script" path="res://Scripts/UI/HUD.gd" id="1_script"]
+[ext_resource type="PackedScene" uid="uid://bfl3l5vxxh10m" path="res://Scripts/UI/StockpileUI.tscn" id="2_stockpile"]
+
+[node name="HUD" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_script")
+
+[node name="StockpileUI" parent="." instance=ExtResource("2_stockpile")]
+layout_mode = 0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 220.0
+offset_bottom = 120.0
+
+[node name="TimePanel" type="PanelContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -220.0
+offset_top = 16.0
+offset_right = -16.0
+offset_bottom = 80.0
+grow_horizontal = 0
+
+[node name="TimeVBox" type="VBoxContainer" parent="TimePanel"]
+layout_mode = 2
+
+[node name="LockHBox" type="HBoxContainer" parent="TimePanel/TimeVBox"]
+layout_mode = 2
+alignment = 2
+
+[node name="LockBtn" type="Button" parent="TimePanel/TimeVBox/LockHBox"]
+unique_name_in_owner = true
+layout_mode = 2
+focus_mode = 0
+toggle_mode = true
+text = "🔓"
+flat = true
+
+[node name="TimeLabel" type="Label" parent="TimePanel/TimeVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Den 1 06:00"
+horizontal_alignment = 1
+
+[node name="SpeedHBox" type="HBoxContainer" parent="TimePanel/TimeVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+alignment = 1
+
+[node name="InspectorPanel" type="PanelContainer" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_top = -320.0
+offset_right = 320.0
+offset_bottom = -280.0
+grow_vertical = 0
+
+[node name="InspectorContent" type="VBoxContainer" parent="InspectorPanel"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="MainPanel" type="PanelContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_top = -260.0
+offset_right = 260.0
+offset_bottom = -16.0
+grow_vertical = 0
+mouse_filter = 1
+
+[node name="MainHBox" type="HBoxContainer" parent="MainPanel"]
+layout_mode = 2
+
+[node name="MainButtonContainer" type="VBoxContainer" parent="MainPanel/MainHBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+
+[node name="VSeparator" type="VSeparator" parent="MainPanel/MainHBox"]
+layout_mode = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="MainPanel/MainHBox"]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="SubMenuContainer" type="VBoxContainer" parent="MainPanel/MainHBox/ScrollContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="HintLabel" type="Label" parent="MainPanel/MainHBox/ScrollContainer/SubMenuContainer"]
+layout_mode = 2
+text = "Vyberte kategorii..."
+horizontal_alignment = 1

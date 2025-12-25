@@ -1,0 +1,58 @@
+[
+  {
+	"id": "move",
+	"enum_value": 1,
+	"name": "Pohyb",
+	"description": "Přesun na určené místo.",
+	"work_tab": false
+  },
+  {
+	"id": "harvest",
+	"enum_value": 2,
+	"name": "Těžba",
+	"description": "Kácení stromů, těžba kamene a sběr plodin.",
+	"work_tab": true
+  },
+  {
+	"id": "build",
+	"enum_value": 3,
+	"name": "Stavba",
+	"description": "Budování konstrukcí a nábytku.",
+	"work_tab": true
+  },
+  {
+	"id": "haul",
+	"enum_value": 4,
+	"name": "Zásobování",
+	"description": "Přenášení surovin do skladů a na staveniště.",
+	"work_tab": true
+  },
+  {
+	"id": "craft",
+	"enum_value": 5,
+	"name": "Výroba",
+	"description": "Výroba předmětů a nástrojů v dílnách.",
+	"work_tab": true
+  },
+  {
+	"id": "eat",
+	"enum_value": 6,
+	"name": "Jídlo",
+	"description": "Konzumace potravy pro doplnění energie.",
+	"work_tab": false
+  },
+  {
+	"id": "demolish",
+	"enum_value": 7,
+	"name": "Bourání",
+	"description": "Odstranění existujících staveb.",
+	"work_tab": true
+  },
+  {
+	"id": "sow",
+	"enum_value": 8,
+	"name": "Farmaření",
+	"description": "Sázení plodin v pěstebních zónách.",
+	"work_tab": true
+  }
+]

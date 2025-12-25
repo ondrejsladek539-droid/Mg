@@ -1,0 +1,57 @@
+[
+	{
+		"id": "heatwave",
+		"name": "Vlna veder",
+		"description": "Nesnesitelné horko sužuje kolonii. Práce je pomalejší a nálada klesá.",
+		"duration": 60,
+		"effects": {
+			"global_efficiency": 0.8,
+			"global_mood_modifier": -10.0
+		},
+		"weight": 10
+	},
+	{
+		"id": "harvest_festival",
+		"name": "Oslavy dožínek",
+		"description": "Čas hodování a radosti! Lidé jsou šťastní, ale moc se jim nechce pracovat.",
+		"duration": 45,
+		"effects": {
+			"global_efficiency": 0.5,
+			"global_mood_modifier": 20.0
+		},
+		"weight": 5
+	},
+	{
+		"id": "royal_inspection",
+		"name": "Královská inspekce",
+		"description": "Přichází kontrolor. Všichni pracují na 120%, ale stres je obrovský.",
+		"duration": 30,
+		"effects": {
+			"global_efficiency": 1.2,
+			"global_mood_modifier": -15.0
+		},
+		"weight": 8
+	},
+	{
+		"id": "plague_scare",
+		"name": "Strach z nákazy",
+		"description": "Kolují zvěsti o nemoci. Lidé jsou nepozorní a bojácní.",
+		"duration": 40,
+		"effects": {
+			"global_accident_chance": 0.05,
+			"global_mood_modifier": -5.0
+		},
+		"weight": 6
+	},
+	{
+		"id": "good_weather",
+		"name": "Příznivé počasí",
+		"description": "Slunce svítí, ptáci zpívají. Vše jde tak nějak lépe.",
+		"duration": 60,
+		"effects": {
+			"global_efficiency": 1.05,
+			"global_mood_modifier": 5.0
+		},
+		"weight": 15
+	}
+]

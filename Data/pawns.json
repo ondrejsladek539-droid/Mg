@@ -1,0 +1,53 @@
+[
+	{
+		"id": "serf",
+		"name": "Nevolník",
+		"description": "Základní pracovní síla pro těžkou práci na poli i v lese.",
+		"social_class": "serf",
+		"stats": {
+			"move_speed": 60.0,
+			"carry_capacity": 50.0,
+			"max_health": 100.0
+		},
+		"needs": {
+			"food_decay": 0.05,
+			"sleep_decay": 0.02,
+			"max_food": 100.0,
+			"max_sleep": 100.0
+		}
+	},
+	{
+		"id": "craftsman",
+		"name": "Řemeslník",
+		"description": "Zručný pracovník, který umí vyrábět nástroje a stavět složitější budovy.",
+		"social_class": "craftsman",
+		"stats": {
+			"move_speed": 70.0,
+			"carry_capacity": 40.0,
+			"max_health": 80.0
+		},
+		"needs": {
+			"food_decay": 0.04,
+			"sleep_decay": 0.02,
+			"max_food": 100.0,
+			"max_sleep": 100.0
+		}
+	},
+	{
+		"id": "noble",
+		"name": "Šlechtic",
+		"description": "Pán panství. Nebude pracovat rukama, ale je mistrem boje a diplomacie.",
+		"social_class": "noble",
+		"stats": {
+			"move_speed": 80.0,
+			"carry_capacity": 20.0,
+			"max_health": 90.0
+		},
+		"needs": {
+			"food_decay": 0.04,
+			"sleep_decay": 0.015,
+			"max_food": 100.0,
+			"max_sleep": 100.0
+		}
+	}
+]

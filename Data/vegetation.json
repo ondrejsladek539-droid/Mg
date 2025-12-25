@@ -1,0 +1,218 @@
+[
+	{
+		"id": "tree_oak",
+		"name": "Dub",
+		"type": "vegetation",
+		"description": "Mohutný dub. Poskytuje kvalitní tvrdé dřevo.",
+		"assets": {
+			"sprite": "res://assets/Vegetation/oak_wood.png", 
+			"color": "FOREST_GREEN" 
+		},
+		"stats": {
+			"harvest_yield": 20,
+			"harvest_resource": "wood",
+			"harvest_time": 5.0,
+			"max_health": 50
+		},
+		"spawn_rules": {
+			"priority": 10,
+			"noise_min": 0.4,
+			"noise_max": 1.0,
+			"chance": 0.7,
+			"on_shore": false,
+			"avoid_water": true
+		},
+		"effects": []
+	},
+	{
+		"id": "tree_pine",
+		"name": "Borovice",
+		"type": "vegetation",
+		"description": "Vysoká borovice. Rychle roste a poskytuje měkké dřevo.",
+		"assets": {
+			"sprite": "res://assets/Vegetation/pine_wood.png",
+			"color": "DARK_GREEN"
+		},
+		"stats": {
+			"harvest_yield": 15,
+			"harvest_resource": "wood",
+			"harvest_time": 4.0,
+			"max_health": 40
+		},
+		"spawn_rules": {
+			"priority": 10,
+			"noise_min": 0.4,
+			"noise_max": 1.0,
+			"chance": 0.3,
+			"on_shore": false,
+			"avoid_water": true
+		},
+		"effects": []
+	},
+	{
+		"id": "bush_berry",
+		"name": "Keř s Bobulemi",
+		"type": "vegetation",
+		"description": "Hustý keř obsypaný jedlými plody.",
+		"assets": {
+			"sprite": "res://assets/Vegetation/berry_bush.png",
+			"color": "LIME_GREEN"
+		},
+		"stats": {
+			"harvest_yield": 10,
+			"harvest_resource": "berries",
+			"harvest_time": 2.0,
+			"max_health": 20
+		},
+		"spawn_rules": {
+			"priority": 20,
+			"noise_min": 0.3,
+			"noise_max": 1.0,
+			"chance": 0.6,
+			"on_shore": false,
+			"avoid_water": true
+		},
+		"effects": [
+			{ "code": "restore_food", "value": 5 } 
+		]
+	},
+	{
+		"id": "rakos",
+		"name": "Rákosí",
+		"type": "vegetation",
+		"description": "Vysoká tráva rostoucí na březích vod.",
+		"assets": {
+			"sprite": "res://assets/Vegetation/reeds.png",
+			"color": "OLIVE"
+		},
+		"stats": {
+			"harvest_yield": 5,
+			"harvest_resource": "rakos",
+			"harvest_time": 1.0,
+			"max_health": 10
+		},
+		"spawn_rules": {
+			"priority": 100,
+			"noise_min": -1.0,
+			"noise_max": 1.0,
+			"chance": 0.5,
+			"on_shore": true,
+			"avoid_water": true
+		},
+		"effects": []
+	},
+	{
+		"id": "plant_wheat",
+		"name": "Pšenice (Rostlina)",
+		"type": "vegetation",
+		"description": "Rostoucí pšenice.",
+		"assets": {
+			"sprite": "res://assets/Vegetation/wheat_stage_3.png",
+			"stages": [
+				"res://assets/Vegetation/wheat_stage_0.png",
+				"res://assets/Vegetation/wheat_stage_1.png",
+				"res://assets/Vegetation/wheat_stage_2.png",
+				"res://assets/Vegetation/wheat_stage_3.png"
+			],
+			"color": "GOLD"
+		},
+		"stats": {
+			"harvest_yield": 20,
+			"harvest_resource": "wheat",
+			"harvest_time": 2.0,
+			"max_health": 10
+		},
+		"growth": {
+			"days_to_mature": 5,
+			"seasons": ["SPRING", "SUMMER"],
+			"sow_work": 2.0
+		},
+		"spawn_rules": {
+			"chance": 0.0,
+			"priority": 0
+		},
+		"effects": []
+	},
+	{
+		"id": "plant_potato",
+		"name": "Brambory (Rostlina)",
+		"type": "vegetation",
+		"description": "Rostoucí brambory.",
+		"assets": {
+			"sprite": "res://assets/Vegetation/potato_stage_3.png",
+			"stages": [
+				"res://assets/Vegetation/potato_stage_0.png",
+				"res://assets/Vegetation/potato_stage_1.png",
+				"res://assets/Vegetation/potato_stage_2.png",
+				"res://assets/Vegetation/potato_stage_3.png"
+			],
+			"color": "DARK_GREEN"
+		},
+		"stats": {
+			"harvest_yield": 15,
+			"harvest_resource": "potato",
+			"harvest_time": 2.0,
+			"max_health": 10
+		},
+		"growth": {
+			"days_to_mature": 4,
+			"seasons": ["SPRING", "SUMMER", "AUTUMN"],
+			"sow_work": 2.0
+		},
+		"spawn_rules": {
+			"chance": 0.0,
+			"priority": 0
+		},
+		"effects": []
+	},
+	{
+		"id": "rock_iron",
+		"name": "Železná Žíla",
+		"type": "resource_node",
+		"description": "Skála s viditelnými žilami železa.",
+		"assets": {
+			"sprite": "res://icon.svg",
+			"color": "RUST"
+		},
+		"stats": {
+			"harvest_yield": 10,
+			"harvest_resource": "iron_ore",
+			"harvest_time": 8.0,
+			"max_health": 200
+		},
+		"spawn_rules": {
+			"priority": 5,
+			"noise_min": 0.7,
+			"noise_max": 1.0,
+			"chance": 0.1,
+			"on_shore": false,
+			"avoid_water": true
+		},
+		"effects": []
+	},
+	{
+		"id": "rock_boulder",
+		"name": "Balvan",
+		"type": "resource_node",
+		"description": "Velký balvan, který lze vytěžit.",
+		"assets": {
+			"sprite": "res://assets/Icons/rock.png",
+			"color": "GRAY"
+		},
+		"stats": {
+			"harvest_yield": 30,
+			"harvest_resource": "stone",
+			"harvest_time": 6.0,
+			"max_health": 100
+		},
+		"spawn_rules": {
+			"priority": 15,
+			"noise_min": 0.5,
+			"noise_max": 1.0,
+			"chance": 0.2,
+			"on_shore": false,
+			"avoid_water": true
+		},
+		"effects": []
+	}
+]

@@ -1,0 +1,215 @@
+[
+	{
+		"id": "wheat",
+		"name": "Pšenice",
+		"type": "material",
+		"tags": ["food", "grain", "raw_food"],
+		"ui_category": "food",
+		"description": "Svazky pšenice. Nutno umlít na mouku.",
+		"assets": {
+			"sprite": "res://assets/Icons/wheat.png",
+			"icon": "res://assets/Icons/wheat.png"
+		},
+		"stats": {
+			"weight": 0.1,
+			"stack_limit": 100,
+			"price": 2,
+			"nutrition": 2
+		},
+		"spoilage": {
+			"rate": 0.005,
+			"days_to_rot": 30,
+			"rot_product": "rotten_mush"
+		}
+	},
+	{
+		"id": "potato",
+		"name": "Brambory",
+		"type": "consumable",
+		"tags": ["food", "raw_food", "vegetable"],
+		"ui_category": "food",
+		"description": "Hlízy brambor. Syté a vydatné jídlo.",
+		"assets": {
+			"sprite": "res://assets/Icons/potato.png",
+			"icon": "res://assets/Icons/potato.png"
+		},
+		"stats": {
+			"weight": 0.2,
+			"stack_limit": 100,
+			"price": 2,
+			"nutrition": 10
+		},
+		"spoilage": {
+			"rate": 0.02,
+			"days_to_rot": 15,
+			"rot_product": "rotten_mush"
+		},
+		"effects": [
+			{ "code": "restore_food", "value": 20 }
+		]
+	},
+	{
+		"id": "wood",
+		"name": "Dřevo",
+		"type": "material",
+		"tags": ["wood", "fuel", "construction_basic"],
+		"ui_category": "resources",
+		"description": "Klády vytěžené z lesa. Základní stavební a otopný materiál.",
+		"assets": {
+			"sprite": "res://assets/Icons/wood_log.png", 
+			"icon": "res://assets/Icons/wood_log.png"
+		},
+		"stats": {
+			"weight": 1.0,
+			"stack_limit": 75,
+			"price": 2,
+			"max_health": 50,
+			"flammability": 1.0
+		}
+	},
+	{
+		"id": "stone",
+		"name": "Kámen",
+		"type": "material",
+		"tags": ["stone", "construction_heavy"],
+		"ui_category": "resources",
+		"description": "Hrubě opracované kameny. Nutné pro pevné zdi a základy.",
+		"assets": {
+			"sprite": "res://assets/Icons/rock.png",
+			"icon": "res://assets/Icons/rock.png"
+		},
+		"stats": {
+			"weight": 2.5,
+			"stack_limit": 75,
+			"price": 1,
+			"max_health": 100,
+			"flammability": 0.0
+		}
+	},
+	{
+		"id": "iron_ore",
+		"name": "Železná Ruda",
+		"type": "material",
+		"tags": ["ore", "metal_source"],
+		"ui_category": "resources",
+		"description": "Surové železo vytěžené ze země. Po roztavení slouží k výrobě nástrojů.",
+		"assets": {
+			"sprite": "res://icon.svg",
+			"icon": "res://icon.svg"
+		},
+		"stats": {
+			"weight": 3.0,
+			"stack_limit": 50,
+			"price": 5,
+			"max_health": 150
+		}
+	},
+	{
+		"id": "berries",
+		"name": "Lesní Plody",
+		"type": "consumable",
+		"tags": ["food", "raw_food", "plant_food"],
+		"ui_category": "food",
+		"description": "Hrst čerstvých lesních plodů. Rychlé, ale málo syté jídlo.",
+		"assets": {
+			"sprite": "res://assets/Icons/berry_basket.png",
+			"icon": "res://assets/Icons/berry_basket.png"
+		},
+		"stats": {
+			"weight": 0.1,
+			"stack_limit": 150,
+			"price": 3,
+			"nutrition": 5,
+			"max_health": 10
+		},
+		"spoilage": {
+			"rate": 0.05,
+			"days_to_rot": 5,
+			"rot_product": "rotten_mush"
+		},
+		"effects": [
+			{ "code": "restore_food", "value": 15 }
+		]
+	},
+	{
+		"id": "rakos",
+		"name": "Rákos",
+		"type": "material",
+		"tags": ["fiber", "flammable"],
+		"ui_category": "resources",
+		"description": "Rostlinná vlákna získávaná u vody. Vhodná na doškové střechy a košíky.",
+		"assets": {
+			"sprite": "res://assets/Icons/reeds.png",
+			"icon": "res://assets/Icons/reeds.png"
+		},
+		"stats": {
+			"weight": 0.2,
+			"stack_limit": 100,
+			"price": 1
+		}
+	},
+	{
+		"id": "bread",
+		"name": "Chléb",
+		"type": "consumable",
+		"tags": ["food", "meal", "grain_product"],
+		"ui_category": "food",
+		"description": "Bochník chleba pečený z mouky. Základ jídelníčku.",
+		"assets": {
+			"icon": "res://icon.svg"
+		},
+		"stats": {
+			"weight": 0.2,
+			"price": 5,
+			"nutrition": 20
+		},
+		"spoilage": {
+			"rate": 0.02,
+			"days_to_rot": 10,
+			"rot_product": "rotten_mush"
+		},
+		"effects": [
+			{ "code": "restore_food", "value": 30 },
+			{ "code": "restore_energy", "value": 5 }
+		]
+	},
+	{
+		"id": "ale",
+		"name": "Pivo",
+		"type": "consumable",
+		"tags": ["drink", "alcohol", "recreational"],
+		"ui_category": "drugs",
+		"description": "Kvašený nápoj pro dobrou náladu.",
+		"assets": {
+			"icon": "res://icon.svg"
+		},
+		"stats": {
+			"weight": 0.5,
+			"price": 8,
+			"nutrition": 5
+		},
+		"effects": [
+			{ "code": "restore_mood", "value": 10 },
+			{ "code": "restore_food", "value": 5 }
+		]
+	},
+	{
+		"id": "potion_health_small",
+		"name": "Bylinný Odvar",
+		"type": "consumable",
+		"tags": ["medicine", "herbal"],
+		"ui_category": "medicine",
+		"description": "Jednoduchý lektvar pro ošetření lehkých zranění.",
+		"assets": {
+			"icon": "res://icon.svg", 
+			"sprite": "res://icon.svg"
+		},
+		"stats": {
+			"weight": 0.5,
+			"price": 10
+		},
+		"effects": [
+			{ "code": "heal_hp", "value": 20 }
+		]
+	}
+]

@@ -1,0 +1,59 @@
+[
+  {
+	"id": "recipe_planks",
+	"result_item_id": "wood",
+	"type": "recipe",
+	"ui_category": "production",
+	"amount": 5,
+	"station": "sawmill",
+	"work_amount": 10,
+	"skill_required": { "crafting": 0 },
+	"ingredients": {
+	  "wood_log": 1
+	},
+	"description": "Nařezat kmen na prkna."
+  },
+  {
+	"id": "recipe_stone_block",
+	"result_item_id": "stone",
+	"type": "recipe",
+	"ui_category": "production",
+	"amount": 5,
+	"station": "stonecutter",
+	"work_amount": 15,
+	"skill_required": { "crafting": 2 },
+	"ingredients": {
+	  "stone_chunk": 1
+	},
+	"description": "Opracovat hrubý kámen na kvádry."
+  },
+  {
+	"id": "recipe_simple_meal",
+	"result_item_id": "bread",
+	"type": "recipe",
+	"ui_category": "cooking",
+	"amount": 1,
+	"station": "campfire",
+	"work_amount": 20,
+	"skill_required": { "cooking": 1 },
+	"ingredients": {
+	  "berries": 10
+	},
+	"description": "Uvařit jednoduché jídlo z lesních plodů."
+  },
+  {
+	"id": "recipe_brew_ale",
+	"result_item_id": "ale",
+	"type": "recipe",
+	"ui_category": "brewing",
+	"amount": 5,
+	"station": "brewery",
+	"work_amount": 100,
+	"skill_required": { "cooking": 3 },
+	"ingredients": {
+	  "wheat": 20,
+	  "water": 10
+	},
+	"description": "Uvařit várku piva."
+  }
+]

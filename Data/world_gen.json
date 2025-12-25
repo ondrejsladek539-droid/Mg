@@ -1,0 +1,15 @@
+{
+	"terrain": {
+		"noise_frequency": 0.02,
+		"water_threshold": -0.2,
+		"dirt_threshold": 0.4
+	},
+	"vegetation": {
+		"noise_frequency": 0.1
+	},
+	"starting_resources": [
+		{ "id": "wood", "min_stacks": 4, "max_stacks": 6, "amount": 50 },
+		{ "id": "stone", "min_stacks": 3, "max_stacks": 5, "amount": 30 },
+		{ "id": "berries", "min_stacks": 3, "max_stacks": 5, "amount": 20 }
+	]
+}

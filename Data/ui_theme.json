@@ -1,0 +1,31 @@
+{
+	"colors": {
+		"background_panel": "#1d232b",
+		"background_button": "#2b3440",
+		"background_button_hover": "#3a4655",
+		"background_button_pressed": "#181d24",
+		"text_primary": "#ffffff",
+		"text_secondary": "#a0a0a0",
+		"border": "#454f5b",
+		"accent": "#3b82f6",
+		"success": "#22c55e",
+		"danger": "#ef4444"
+	},
+	"fonts": {
+		"size_default": 14,
+		"size_title": 18,
+		"size_small": 12
+	},
+	"layout": {
+		"button_height": 35,
+		"icon_button_size": 48,
+		"panel_corner_radius": 2,
+		"border_width": 1
+	},
+	"textures": {
+		"button_normal": "",
+		"button_hover": "",
+		"button_pressed": "",
+		"panel_background": ""
+	}
+}
